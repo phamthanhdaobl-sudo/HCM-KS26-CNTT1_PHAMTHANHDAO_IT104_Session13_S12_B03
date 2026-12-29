@@ -96,18 +96,7 @@ Kết quả: vùng chạm của mỗi liên kết menu và liên kết Giỏ hà
 8. Phần đầu trang có chiều cao xấp xỉ 321 px theo kết quả mẫu của đề bài.
 9. Không đặt `width` hoặc `position` cho các khối thuộc phần đầu trang.
 
-## 6. Kiểm tra trước khi nộp
-
-- Tệp CSS được bổ sung ở cuối tệp, không sửa bộ nhận diện và quy tắc ảnh có sẵn.
-- Bốn bộ chọn được triển khai: `.site-header`, `.main-nav ul`, `.main-nav a`, `.cart-link`.
-- Các quy tắc là quy tắc gốc, nằm ngoài `@media`.
-- Không khai báo `width` hoặc `position` cho các khối phần đầu trang.
-- Lệnh tự kiểm cho phần 2: `python3 kiem_tra.py 2`.
-- Kiểm tra HTML: mở `starter/index.html` bằng W3C Nu HTML Checker ở chế độ tải tệp lên.
-- Kiểm tra CSS: mở `starter/css/style.css` bằng W3C CSS Validation Service ở chế độ tải tệp lên.
-- Kiểm tra trực quan: bật chế độ thiết bị 390 px, chọn một liên kết menu trong Elements và xác nhận kích thước vùng bấm; trang không xuất hiện thanh cuộn ngang.
-
-## 7. Tệp đã cập nhật
+## 6. Tệp đã cập nhật
 
 - `starter/css/style.css`: bổ sung bốn quy tắc CSS cho phần đầu trang và vùng chạm.
 - `starter/index.html`: giữ nguyên nội dung và cấu trúc được phát.
